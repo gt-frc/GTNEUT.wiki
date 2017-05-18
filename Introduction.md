@@ -1,4 +1,3 @@
-# Introduction
 Neutral particles (atoms and molecules) are always present in thermonuclear laboratory plasmas such as those
 encountered in magnetic fusion experiments, especially in regions near material surfaces. The majority of these
 neutrals are the direct result of particle recycling, i.e., plasma ions striking material walls and reflected back as
