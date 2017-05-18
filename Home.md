@@ -1,6 +1,6 @@
 GTNEUT is a two-dimensional code for the calculation of the transport of neutral particles in fusion plasmas. It is based on the Transmission and Escape Probabilities (TEP) method and can be considered a computationally efficient alternative to traditional Monte Carlo methods. The code has been benchmarked extensively against Monte Carlo and has been used to model the distribution of neutrals in fusion experiments.
 
-#Introduction
+# Introduction
 Neutral particles (atoms and molecules) are always present in thermonuclear laboratory plasmas such as those
 encountered in magnetic fusion experiments, especially in regions near material surfaces. The majority of these
 neutrals are the direct result of particle recycling, i.e., plasma ions striking material walls and reflected back as
